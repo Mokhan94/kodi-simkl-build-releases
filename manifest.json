@@ -1,10 +1,10 @@
 {
   "manifest_version": 1,
   "name": "Kodi Simkl Build",
-  "version": "0.1.25",
+  "version": "0.1.26",
   "channel": "stable",
   "minimum_kodi": 21,
-  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.25/kodi-simkl-build-0.1.25.zip",
-  "sha256": "abca0f538f8261060733c49701b2d1cfc98eb6f3f8e74067a1cfad6dbfb4b9b4",
-  "release_notes": "Restores Prism app configuration for fresh-install debrid and Simkl authorization, restores TMDb Helper awards data, and improves Android sign-in error handling. Existing account settings are preserved."
+  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.26/kodi-simkl-build-0.1.26.zip",
+  "sha256": "cd766f644c08df627c15f0632540a9d1e119e2f1129fb3877df24afc740d0482",
+  "release_notes": "Updates Arctic Horizon 2 widget layouts and plot display, applies the home search preference from the local build, and makes Otaku artwork portable."
 }
