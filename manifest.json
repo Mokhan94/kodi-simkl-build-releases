@@ -1,10 +1,10 @@
 {
   "manifest_version": 1,
   "name": "Kodi Simkl Build",
-  "version": "0.1.26",
+  "version": "0.1.27",
   "channel": "stable",
   "minimum_kodi": 21,
-  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.26/kodi-simkl-build-0.1.26.zip",
-  "sha256": "cd766f644c08df627c15f0632540a9d1e119e2f1129fb3877df24afc740d0482",
-  "release_notes": "Updates Arctic Horizon 2 widget layouts and plot display, applies the home search preference from the local build, and makes Otaku artwork portable."
+  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.27/kodi-simkl-build-0.1.27.zip",
+  "sha256": "a4663ea8daf625ef80a06450e52cc79b096c72aaf53aef9d5e95cbe49cfa50b1",
+  "release_notes": "Build Setup now opens over the current screen. Closing it from the skin home menu returns directly to the skin without opening Android Apps."
 }
