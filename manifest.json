@@ -1,10 +1,10 @@
 {
   "manifest_version": 1,
   "name": "Kodi Simkl Build",
-  "version": "0.1.24",
+  "version": "0.1.25",
   "channel": "stable",
   "minimum_kodi": 21,
-  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.24/kodi-simkl-build-0.1.24.zip",
-  "sha256": "ba23b1ad01795d544953984f3e5572a205f1e837d13cc6b7c29aea6b5497cdf5",
-  "release_notes": "Replaces Seren with Prism 5.0.72 and includes a4kScrapers for fresh installs. TMDb Helper defaults to Prism for movies and episodes. Authorize your debrid account in Prism after upgrading."
+  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.25/kodi-simkl-build-0.1.25.zip",
+  "sha256": "abca0f538f8261060733c49701b2d1cfc98eb6f3f8e74067a1cfad6dbfb4b9b4",
+  "release_notes": "Restores Prism app configuration for fresh-install debrid and Simkl authorization, restores TMDb Helper awards data, and improves Android sign-in error handling. Existing account settings are preserved."
 }
