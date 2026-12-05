@@ -1,10 +1,10 @@
 {
   "manifest_version": 1,
   "name": "Kodi Simkl Build",
-  "version": "0.1.23",
+  "version": "0.1.24",
   "channel": "stable",
   "minimum_kodi": 21,
-  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.23/kodi-simkl-build-0.1.23.zip",
-  "sha256": "17b1173452d663bef8ed51906bcfcc61ed827a0b5467fb8c2f84835f3f5c7f94",
-  "release_notes": "Updates TMDb Helper MultiService, Seren, and the saved Arctic Horizon 2 layout. Includes native Simkl progress, keyboard autocomplete, and the optional Otaku widget picker fix. Build Setup preserves Simkl and Real-Debrid authorization defaults."
+  "package_url": "https://github.com/Mokhan94/kodi-simkl-build-releases/releases/download/v0.1.24/kodi-simkl-build-0.1.24.zip",
+  "sha256": "ba23b1ad01795d544953984f3e5572a205f1e837d13cc6b7c29aea6b5497cdf5",
+  "release_notes": "Replaces Seren with Prism 5.0.72 and includes a4kScrapers for fresh installs. TMDb Helper defaults to Prism for movies and episodes. Authorize your debrid account in Prism after upgrading."
 }

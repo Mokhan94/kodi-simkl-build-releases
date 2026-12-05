@@ -26,7 +26,8 @@ These steps are for a fresh **Kodi 21 (Omega)** installation and can be complete
 ## 4. Connect your accounts
 
 - **Simkl** — Open **Setup → Connect Simkl → TMDb Helper** and follow the on-screen instructions. This powers your movie and TV progress lists.
-- **Real-Debrid** — Open **Setup → Connect Debrid Account → Seren → Real-Debrid** and follow the device authorization instructions.
+- **Real-Debrid or Premiumize** — Open **Setup → Connect Debrid Account → Prism**, select your service, and follow the device authorization instructions. After upgrading from a Seren-based build, authorize your debrid account again in Prism.
+- **Prism providers** — The build includes a4kScrapers. Prism discovers it on startup. Open **Prism → Tools → Provider Manager** to check its status.
 - **Anime** — Install **Otaku Testing** from Build Setup if you want to use the Anime tab. Otaku has its own Simkl and debrid sign-in options in Build Setup.
 
 For future releases, open **Build Setup → Check for updates**. Use the small installer ZIP with Kodi’s **Install from zip file** menu. Build Setup handles downloading and applying the full build. [Latest release notes](https://github.com/Mokhan94/kodi-simkl-build-releases/releases/latest)
